@@ -79,3 +79,19 @@ If an OS update replaces main.conf, repair preserves the first backup as main.co
 Run `python3 -B build.py` from the repository root. It runs simulations using temporary files, checks the launchers and builds both archives and checksums under `dist/`. The tests do not replace hardware testing.
 
 Thanks to the contributors documenting the [SteamOS Nano pairing issue](https://github.com/ValveSoftware/SteamOS/issues/3058) and the [BlueZ privacy workaround](https://github.com/Raigor2/steamos-xboxnano-bt-fix). See also the [Linux uinput documentation](https://docs.kernel.org/input/uinput.html). Independent community project, unaffiliated with Microsoft or Valve.
+
+## 🤖 AI-Assisted Development
+
+NanoDeck was developed with the assistance of ChatGPT.
+
+I used AI to help research the problem, write code, develop
+solutions and troubleshoot issues. I personally tested the
+software on my own Steam Deck and Xbox Nano Controller,
+providing feedback throughout development.
+
+I want to be completely transparent about how this project
+was created. My goal is to help other Steam Deck owners
+experiencing the same problems.
+
+This is a community project, and feedback and contributions
+are always welcome.
