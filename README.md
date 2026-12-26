@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36860651/README.md)
 # NanoDeck
 
 **Use an Xbox Nano over Bluetooth on Steam Deck.** NanoDeck fixes a specific pairing problem, translates the button layout into a virtual Xbox 360 controller, and hides the duplicate physical gamepad in Steam Input.
